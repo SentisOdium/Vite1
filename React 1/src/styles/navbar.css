@@ -1,0 +1,21 @@
+.navOuter{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: cadetblue;
+    display: flex;
+}
+.links{
+    display: inline-block;
+    padding: 2px;
+    border: none;
+    color: brown;
+}
+.links:hover{
+    
+}
+.aTag{
+    text-decoration: none;
+}
